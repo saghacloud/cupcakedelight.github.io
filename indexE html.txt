@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cupcake Delight</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fff7f9;
+      color: #333;
+    }
+    header {
+      background: #f8b6c1;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .cupcakes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    footer {
+      background: #f8b6c1;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    button {
+      background: #f06292;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🧁 Cupcake Delight</h1>
+  <p>Des cupcakes faits maison avec amour</p>
+</header>
+
+<section>
+  <h2>Nos cupcakes</h2>
+  <div class="cupcakes">
+    <div class="card">
+      <h3>Vanille</h3>
+      <p>Doux et classique</p>
+    </div>
+    <div class="card">
+      <h3>Chocolat</h3>
+      <p>Riche et gourmand</p>
+    </div>
+    <div class="card">
+      <h3>Fraise</h3>
+      <p>Frais et fruité</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Commander</h2>
+  <p>Commandes personnalisées pour anniversaires, événements et cadeaux.</p>
+  <button>Nous contacter</button>
+</section>
+
+<footer>
+  <p>© 2026 Cupcake Delight | Instagram : @cupcakedelight</p>
+</footer>
+
+</body>
+</html>
